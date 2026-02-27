@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 
 const experience = [
   {
-    role: 'Software Developer',
+    role: 'Software Developer ||',
     company: 'EXFO',
     companyUrl: 'https://www.exfo.com/en/',
     period: 'Apr 2024 – Present',

@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-inner">
-          <p>© 2025 Shalvi Saxena</p>
+          <p>© 2026 Shalvi Saxena</p>
           <div className="footer-links">
             <a href="mailto:shalvi.saxena97@live.com">Email</a>
             <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
